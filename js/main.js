@@ -3,7 +3,7 @@ onload = () => {
   const c = setTimeout(() => {
     document.body.classList.remove("not-loaded");
 
-    const titles = ('Iman This is Yours').split('')
+    const titles = ('Vickstar❤️❤️ This is Yours').split('')
     const titleElement = document.getElementById('title');
     let index = 0;
 
